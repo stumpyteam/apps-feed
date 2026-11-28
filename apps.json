@@ -66,6 +66,19 @@
    "status": "soon",
    "icon": "icons/pointway.png",
    "iv": "dec3fc699b46"
+  },
+  {
+   "id": "glowsweeper",
+   "name": "Glowsweeper",
+   "kind": "game",
+   "line": "Minesweeper, one floor deeper.",
+   "color": "#ffb23f",
+   "package": "com.stumpyteam.glowsweeper",
+   "store": "",
+   "page": "https://stumpyteam.dev/games/#glowsweeper",
+   "status": "soon",
+   "icon": "icons/glowsweeper.png",
+   "iv": "2504c266ce67"
   }
  ]
 }
