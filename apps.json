@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "apps": [
   {
    "id": "subchirp",
@@ -35,9 +35,9 @@
    "line": "A heads-up before the pressure drops.",
    "color": "#f07a2a",
    "package": "com.stumpyteam.barolark",
-   "store": "",
+   "store": "https://play.google.com/store/apps/details?id=com.stumpyteam.barolark",
    "page": "https://stumpyteam.dev/apps/#barolark",
-   "status": "soon",
+   "status": "live",
    "icon": "icons/barolark.png",
    "iv": "8b4890eb3ad1"
   },
