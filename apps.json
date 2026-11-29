@@ -22,9 +22,9 @@
    "line": "Never miss a return again.",
    "color": "#16a37f",
    "package": "com.stumpyteam.receiptick",
-   "store": "",
+   "store": "https://play.google.com/store/apps/details?id=com.stumpyteam.receiptick",
    "page": "https://stumpyteam.dev/receiptick/",
-   "status": "soon",
+   "status": "live",
    "icon": "icons/receiptick.png",
    "iv": "2e9a400e4106"
   },
