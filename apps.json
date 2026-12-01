@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "apps": [
   {
    "id": "subchirp",
@@ -9,9 +9,9 @@
    "line": "Know before you're charged.",
    "color": "#f1fa8c",
    "package": "com.stumpyteam.subchirp",
-   "store": "",
-   "page": "https://stumpyteam.dev/apps/#subchirp",
-   "status": "soon",
+   "store": "https://play.google.com/store/apps/details?id=com.stumpyteam.subchirp",
+   "page": "https://stumpyteam.dev/subchirp/",
+   "status": "live",
    "icon": "icons/subchirp.png",
    "iv": "2e903cd12390"
   },
