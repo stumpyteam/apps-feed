@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "apps": [
   {
    "id": "subchirp",
@@ -48,9 +48,9 @@
    "line": "Sudoku that never ends.",
    "color": "#de7432",
    "package": "com.stumpyteam.risedoku",
-   "store": "",
+   "store": "https://play.google.com/store/apps/details?id=com.stumpyteam.risedoku",
    "page": "https://stumpyteam.dev/risedoku/",
-   "status": "soon",
+   "status": "live",
    "icon": "icons/risedoku.png",
    "iv": "9ae504161426"
   },
