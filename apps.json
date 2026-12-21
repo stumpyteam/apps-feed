@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-21",
  "apps": [
   {
    "id": "subchirp",
@@ -74,9 +74,9 @@
    "line": "Minesweeper, one floor deeper.",
    "color": "#ffb23f",
    "package": "com.stumpyteam.glowsweeper",
-   "store": "",
+   "store": "https://play.google.com/store/apps/details?id=com.stumpyteam.glowsweeper",
    "page": "https://stumpyteam.dev/games/#glowsweeper",
-   "status": "soon",
+   "status": "live",
    "icon": "icons/glowsweeper.png",
    "iv": "2504c266ce67"
   }
