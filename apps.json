@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "apps": [
   {
    "id": "subchirp",
@@ -61,9 +61,9 @@
    "line": "A calm, clever arrow maze.",
    "color": "#ff7a59",
    "package": "com.stumpyteam.pointway",
-   "store": "",
+   "store": "https://play.google.com/store/apps/details?id=com.stumpyteam.pointway",
    "page": "https://stumpyteam.dev/games/#pointway",
-   "status": "soon",
+   "status": "live",
    "icon": "icons/pointway.png",
    "iv": "dec3fc699b46"
   },
